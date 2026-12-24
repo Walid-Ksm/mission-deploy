@@ -8,8 +8,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      # TODO: Check out the repository.
-      # TODO: Set up Python 3.12.
-      # TODO: Install requirements.
-      # TODO: Run pytest.
-      # TODO: Build the Docker image.
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+      - run: python -m pytest
+      - run: docker build -t mission .
