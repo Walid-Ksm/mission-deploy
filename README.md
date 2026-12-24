@@ -17,4 +17,6 @@ Open your team's GitHub repository using **Code → Codespaces → Create codesp
 
 Rotate the keyboard after each mission. Show the mentor your success check before moving on.
 
+Your mentor gives you a mission code after each check. Once the app is running after M2, enter the codes you have earned on the dashboard. Return to your team's forwarded port in the same browser to continue your progress. The final launch still uses the runtime launch code.
+
 Run commands in the terminal. View the app using the forwarded port 5000 in the Ports tab. Stop a running app with Ctrl+C.

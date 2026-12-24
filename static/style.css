@@ -116,6 +116,17 @@ h1 span { color: var(--blue); }
 .mission-track p { color: #536477; font-size: .9rem; }
 .stage-state { display: inline-flex; align-items: center; gap: 7px; border-radius: 5px; color: var(--status-text); background: var(--status-pale); font-size: .82rem; font-weight: 700; padding: 5px 9px; margin-top: 18px; }
 .stage-state span { width: 7px; height: 7px; }
+.stage-unlocked { --signal: var(--green); color: #176b32; background: #eaf8ee; }
+.mission-instruction { color: #536477; margin-bottom: 14px; }
+.mission-ready { color: #176b32; background: #eaf8ee; padding: 10px 14px; border-radius: 8px; margin-bottom: 14px; font-weight: 700; }
+.unlock-form { display: grid; gap: 6px; margin-top: 12px; }
+.unlock-form label { font-size: .8rem; font-weight: 650; color: #536477; }
+.unlock-form input, .unlock-form button { width: 100%; min-width: 0; font: inherit; font-size: .86rem; padding: 9px 10px; border-radius: 5px; }
+.unlock-form input { border: 1px solid #a2b0c2; background: #fff; color: var(--ink); }
+.unlock-form button { border: 0; background: #244e92; color: white; cursor: pointer; font-weight: 650; }
+.unlock-form button:hover { background: #1b3d75; }
+.unlock-form :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.unlock-form .mission-error { color: #a5231b; font-size: .8rem; }
 footer { display: flex; justify-content: space-between; gap: 10px; font-size: .8rem; color: #687786; padding-top: 28px; }
 
 @keyframes pulse { 50% { opacity: .5; } }
