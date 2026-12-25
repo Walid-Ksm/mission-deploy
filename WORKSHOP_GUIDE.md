@@ -22,7 +22,9 @@ You will work in a separate GitHub repository and use Codespaces for all termina
 
 After each mission, your mentor validates the work and gives you a code. Keep each code until you can enter it on the dashboard. The finale uses all four words in mission order.
 
-## 0. Set up your team
+---
+
+## M0. Set up your team
 
 ### Create a team repository
 
