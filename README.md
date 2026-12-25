@@ -3,13 +3,15 @@
 Your startup's only DevOps engineer has left. The app must launch today.
 In teams of 2–3, rescue its configuration, container, and delivery pipeline.
 
+Follow the [complete participant workshop guide](WORKSHOP_GUIDE.md) for commands, explanations, checks, and the final delivery exercise.
+
 | Stage | Time |
 | --- | ---: |
 | Briefing and Codespace setup | 15 min |
 | [M1 — Git](missions/m1-git.md) | 15 min |
 | [M2 — Configuration](missions/m2-configuration.md) | 15 min |
 | [M3 — Docker](missions/m3-docker.md) | 25 min |
-| [M4 — CI](missions/m4-ci.md) | 30 min |
+| [M4 — CI/CD](missions/m4-ci.md) | 30 min |
 | [Finale](missions/finale.md) | 10 min |
 | Debrief or [bonus](missions/bonus.md) | 10 min |
 

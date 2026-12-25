@@ -8,7 +8,7 @@ A release uses the checked code and the settings needed at runtime.
 
 ## Tasks
 1. Confirm you are on the latest main branch.
-2. Rebuild the image and run it with your local environment file and the launch code supplied by your mentor. Use the Docker option `-e LAUNCH_CODE=<code>`.
+2. Pull the published GHCR image using the participant guide. Run it with your local environment file and the assembled launch code.
 3. Open the forwarded port and show mission control your result.
 
 ## Success check
